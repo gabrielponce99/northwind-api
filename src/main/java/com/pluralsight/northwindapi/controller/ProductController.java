@@ -34,6 +34,11 @@ public class ProductController {
         return ResponseEntity.notFound().build();
     }
 
+    @GetMapping("/search")
+    public List<Product> searchProductName(@RequestParam String name) {
+        return productService.searchByName(name);
+    }
+
     @PostMapping
     public ResponseEntity<Product> addProduct(@RequestBody Product product) {
         Product savedProduct = productService.addProduct(product);
