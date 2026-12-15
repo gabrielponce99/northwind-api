@@ -22,4 +22,21 @@ public class SupplierService {
     public Optional<Supplier> getSupplierById(int id) {
         return supplierRepository.findById(id);
     }
+
+    public Supplier addSupplier(Supplier supplier) {
+        return supplierRepository.save(supplier);
+    }
+
+    public boolean supplierExists(int id) {
+        return supplierRepository.existsById(id);
+    }
+
+    public Supplier updateSupplier(int id, Supplier supplier) {
+        supplier.setSupplierId(id);
+        return supplierRepository.save(supplier);
+    }
+
+    public void deleteSupplier(int id) {
+        supplierRepository.deleteById(id);
+    }
 }
