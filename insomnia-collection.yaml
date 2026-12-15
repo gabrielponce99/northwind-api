@@ -1,0 +1,260 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Northwind Test
+meta:
+  id: wrk_cb88676cc59543ae908b9b59bafa67cd
+  created: 1797024867780
+  modified: 1797024944309
+  description: ""
+collection:
+  - url: http://localhost:8080/api/products
+    name: All Products
+    meta:
+      id: req_b0b136a9f6c44781bb51eb918701e7c0
+      created: 1797024867813
+      modified: 1797346791222
+      isPrivate: false
+      description: ""
+      sortKey: -1797024867813
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products
+    name: Insert Product
+    meta:
+      id: req_0edea66139814c4b818f485a9f7ec020
+      created: 1797025506951
+      modified: 1797349209624
+      isPrivate: false
+      description: ""
+      sortKey: -1797010459085.25
+    method: POST
+    body:
+      mimeType: application/json
+      text: ""
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/4
+    name: Update Product
+    meta:
+      id: req_5aaf930538574decb862336504274fc9
+      created: 1797025771485
+      modified: 1797280576184
+      isPrivate: false
+      description: ""
+      sortKey: -1797008057630.625
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"productId": 1,
+        	"productName": "PAN CORN FLOUR",
+        	"unitPrice": 4.50
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/4
+    name: Delete Product
+    meta:
+      id: req_7749dadc3e47442696f648cd4725da36
+      created: 1797025965697
+      modified: 1797025968235
+      isPrivate: false
+      description: ""
+      sortKey: -1797006856903.3125
+    method: DELETE
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"productId": 1,
+        	"productName": "PAN CORN FLOUR",
+        	"unitPrice": 4.50
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/9999
+    name: Products By ID
+    meta:
+      id: req_004c1ef9183147f5b56e7e7a610511a5
+      created: 1797026015221
+      modified: 1797283621021
+      isPrivate: false
+      description: ""
+      sortKey: -1797012860539.875
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/suppliers
+    name: All Suppliers
+    meta:
+      id: req_3b295dd4872647a39c82a5f8e91fafd5
+      created: 1797346807897
+      modified: 1797347878608
+      isPrivate: false
+      description: ""
+      sortKey: -1797018864176.4375
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/suppliers/9999
+    name: Suppliers By ID
+    meta:
+      id: req_d827ec12f2644d2f8a9af9497a7ea2f0
+      created: 1797347206868
+      modified: 1797347228026
+      isPrivate: false
+      description: ""
+      sortKey: -1797011659812.5625
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products
+    name: Insert Supplier
+    meta:
+      id: req_b21da8f8c6f24551913591d4a1935b7f
+      created: 1797347487420
+      modified: 1797349202891
+      isPrivate: false
+      description: ""
+      sortKey: -1797009258357.9375
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"city": "Buenos Aires",
+        		"companyName": "La Granja",
+        		"contactName": "Sergio Pinzon",
+        		"contactTitle": "Purchasing Manager",
+        		"phone": "(854) 784-2222",
+        		"supplierId": 31
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/4
+    name: Update Supplier
+    meta:
+      id: req_526a992da1904e3c83c2898117465bfb
+      created: 1797347501871
+      modified: 1797347501871
+      isPrivate: false
+      description: ""
+      sortKey: -1797007457266.9688
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"productId": 1,
+        	"productName": "PAN CORN FLOUR",
+        	"unitPrice": 4.50
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/4
+    name: Delete Supplier
+    meta:
+      id: req_262de8e104bd4d6581b9880bdf69df9a
+      created: 1797347509873
+      modified: 1797347509873
+      isPrivate: false
+      description: ""
+      sortKey: -1797006256539.6562
+    method: DELETE
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"productId": 1,
+        	"productName": "PAN CORN FLOUR",
+        	"unitPrice": 4.50
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+environments:
+  name: Base Environment
+  meta:
+    id: env_83c46db2304772014e91f7daa4797e9981b0005f
+    created: 1797024867794
+    modified: 1797024867794
+    isPrivate: false
