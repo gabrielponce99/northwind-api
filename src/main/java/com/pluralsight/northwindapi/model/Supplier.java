@@ -4,7 +4,7 @@ package com.pluralsight.northwindapi.model;
 import jakarta.persistence.*;
 
 @Entity
-@Table(name = "supplier")
+@Table(name = "suppliers")
 public class Supplier {
 
     @Id
