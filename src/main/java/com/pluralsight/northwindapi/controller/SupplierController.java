@@ -10,6 +10,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 import java.util.List;
+import java.util.Optional;
 
 @RestController
 @RequestMapping("/api/suppliers")
@@ -26,7 +27,12 @@ public class SupplierController {
     }
 
     @GetMapping("/{id}")
-    public Supplier getSupplierById(@PathVariable int id) {
-        return supplierRepository.findById(id).orElse(null);
+    public ResponseEntity<Object> getSupplierById(@PathVariable int id) {
+        Optional<Supplier> supplier = supplierRepository.findById(id);
+
+        if (supplier.isPresent()) {
+            return ResponseEntity.ok(supplier.get());
+        }
+        return ResponseEntity.notFound().build();
     }
 }
