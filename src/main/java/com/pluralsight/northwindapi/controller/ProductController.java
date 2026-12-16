@@ -35,8 +35,8 @@ public class ProductController {
     }
 
     @GetMapping("/search")
-    public List<Product> searchProductName(@RequestParam String name) {
-        return productService.searchByName(name);
+    public List<Product> searchProductName(@RequestParam String productName) {
+        return productService.searchByName(productName);
     }
 
     @PostMapping
